@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Project - Deep Real Shield</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="content" id="content">
+        <section class="project" id="project">
+            <div class="project-name">𝘿𝙚𝙚𝙥 𝙍𝙚𝙖𝙡 𝙎𝙝𝙞𝙚𝙡𝙙</div>
+            <div class="introduction">
+             Deep Real Shield is an advanced AI system designed to verify whether an image or video is real or digitally manipulated. It analyzes facial movements, pixel-level inconsistencies, and unnatural visual patterns to determine authenticity. Using deep-learning models, the system can identify even the smallest irregularities that reveal whether content has been artificially modified. This helps organizations and individuals ensure that the media they see and share is truly real and trustworthy.
+            </div>
+            <div class="tools">
+                <h2>𝙀𝙨𝙨𝙚𝙣𝙩𝙞𝙖𝙡 𝙏𝙚𝙘𝙝𝙣𝙤𝙡𝙤𝙜𝙞𝙚𝙨 𝙐𝙩𝙞𝙡𝙞𝙯𝙚𝙙</h2>
+                <ul>
+                    <li><strong>𝙊𝙥𝙚𝙣𝘾𝙑 :</strong> Extracts and preprocesses video frames for analysis.</li>
+                    <li><strong>𝙈𝙚𝙙𝙞𝙖𝙋𝙞𝙥𝙚 :</strong>  Detects facial landmarks and micro-expressions.</li>
+                    <li><strong>𝙁𝙁𝙢𝙥𝙚𝙜 :</strong> Converts and splits videos into frames for detailed evaluation.</li>
+                    <li><strong>𝙋𝙮𝙏𝙤𝙧𝙘𝙝 :</strong>  Trains deep-learning models for advanced threat classification and prediction.</li>
+                </ul>
+            </div>
+            <div class="making-process">
+                <h2>𝙎𝙮𝙨𝙩𝙚𝙢 𝘾𝙤𝙣𝙨𝙩𝙧𝙪𝙘𝙩𝙞𝙤𝙣 𝙋𝙧𝙤𝙘𝙚𝙙𝙪𝙧𝙚</h2>
+                <p>The first phase begins with collecting datasets that include both real and digitally altered images and videos. FFmpeg is used to convert these videos into separate frames so each frame can be analyzed individually. With OpenCV, frames are enhanced, cleaned, and resized to maintain consistency. Facial landmark extraction is then performed to capture subtle human expressions that distinguish real footage from manipulated content.</p>
+                <p>In the second phase, a deep-learning model is developed using PyTorch. This model learns to differentiate between authentic and modified visuals by studying thousands of patterns. After training, the model is optimized to work efficiently in real time. A decision engine is integrated that produces an authenticity score for every input image or video.</p>
+            </div>
+            <div class="how-it-works">
+                <h2>𝙊𝙥𝙚𝙧𝙖𝙩𝙞𝙤𝙣𝙖𝙡 𝙒𝙤𝙧𝙠𝙛𝙡𝙤𝙬</h2>
+                <p>When a user uploads an image or video, DeepFakeShield first uses FFmpeg to break the video into frames. OpenCV then reads each frame and detects facial regions along with important key points. These points help the system understand natural and unnatural facial behavior.</p>
+                <p>In the next stage, all processed frames are passed through the AI model trained in PyTorch. The model examines texture patterns, lighting inconsistencies, and facial movement mismatches. Based on this analysis, it assigns an authenticity score and provides a final verdict on whether the media appears real or artificially manipulated.</p>
+            </div>
+            <div class="result">
+                <h2>𝙁𝙞𝙣𝙖𝙡 𝙍𝙚𝙨𝙪𝙡𝙩</h2>
+                <p>Deep Real Shield successfully verifies media authenticity, helping users identify digitally altered content and preventing the spread of misinformation by ensuring that shared images and videos are genuinely real.</p>
+            </div>
+            <a href="about.html" class="previous-btn">Previous</a>
+        </section>
+    </div>
+</body>
+</html>

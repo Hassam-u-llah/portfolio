@@ -1,0 +1,117 @@
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(-45deg, #e2e5e7, #818283, #5d919e, #345158);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+            color: #fff;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }  
+
+        /* Project Section */
+        .project {
+            padding: 120px 50px 50px;
+            min-height: 100vh;
+            text-align: center;
+        }
+        .project-name {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ffd700, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .introduction {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            color: #e0e0e0;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .tools {
+            margin-bottom: 40px;
+        }
+        .tools h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ffd700, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tools ul {
+            list-style: none;
+            padding: 0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .tools li {
+            margin-bottom: 20px;
+            text-align: left;
+            color: #e0e0e0;
+        }
+        .tools li strong {
+            color: #ffd700;
+        }
+        .making-process, .how-it-works, .result {
+            margin-bottom: 40px;
+        }
+        .making-process h2, .how-it-works h2, .result h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ffd700, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .making-process p, .how-it-works p, .result p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #e0e0e0;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+        .previous-btn {
+            background: linear-gradient(45deg, #ffd700, #ff6b6b);
+            color: #000;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .previous-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            .project {
+                padding: 100px 20px 50px;
+            }
+            .project-name {
+                font-size: 36px;
+            }
+            .introduction, .making-process p, .how-it-works p, .result p {
+                font-size: 16px;
+            }
+            .tools h2, .making-process h2, .how-it-works h2, .result h2 {
+                font-size: 28px;
+            }
+        }
+

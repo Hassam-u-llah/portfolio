@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+    </style>
+</head>
+<body>
+    <div id="main-content">
+        <header class="animated-header">
+            <div class="logo">𝘱𝘰𝘳𝘵𝘧𝘰𝘭𝘪𝘰.</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skill.html">Skills</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </header>
+
+        <div class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skill.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <section class="contact" id="contact">
+            <h1>𝙂𝙚𝙩 𝙄𝙣 𝙏𝙤𝙪𝙘𝙝</h1>
+            <p>Have a project proposal or an inquiry? Please send me a message, and I will respond at the earliest. I look forward to the opportunity to collaborate and create exceptional work together !</p>
+            <form class="contact-form" id="contactForm" action="send.php" method="post">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+        <footer>
+            © 2026. All Rights Reserved. Design & Developed by Hassam.
+        </footer>
+    </div>
+
+    <div class="notification" id="notification">
+        <p>Thank you for reaching out. A response from the owner will be provided soon.</p>
+        <button class="ok-btn" id="okBtn">OK</button>
+    </div>
+</body>
+</html>

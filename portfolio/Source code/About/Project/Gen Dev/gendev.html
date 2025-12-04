@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Project - Gen Dev</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="content" id="content">
+        <section class="project" id="project">
+            <div class="project-name">𝙂𝙚𝙣 𝘿𝙚𝙫</div>
+            <div class="introduction">
+             GenDev is an AI-powered generative development tool that automatically produces complete frontend and backend code based on user prompts. It is designed to improve developer productivity by reducing manual coding effort and accelerating software development. The system understands natural-language instructions and generates ready-to-use, clean, and optimized code for web and software projects. GenDev enables developers to build applications faster while ensuring high code quality and consistency.
+            </div>
+            <div class="tools">
+                <h2>𝙀𝙨𝙨𝙚𝙣𝙩𝙞𝙖𝙡 𝙏𝙚𝙘𝙝𝙣𝙤𝙡𝙤𝙜𝙞𝙚𝙨 𝙐𝙩𝙞𝙡𝙞𝙯𝙚𝙙</h2>
+                <ul>
+                    <li><strong>𝙏𝙧𝙖𝙣𝙨𝙛𝙤𝙧𝙢𝙚𝙧𝙨 :</strong> Advanced language models that interpret prompts and generate accurate code.</li>
+                    <li><strong>𝙁𝙖𝙨𝙩𝘼𝙋𝙄 :</strong> Handles backend API requests and interacts with the code-generation model.</li>
+                    <li><strong>𝙉𝙚𝙭𝙩.𝙟𝙨 :</strong> Provides a user-friendly interface for entering prompts and displaying generated code.</li>
+                    <li><strong>𝘿𝙤𝙘𝙠𝙚𝙧 :</strong> Containerizes the entire system to ensure stability, portability, and consistent performance.</li>
+                </ul>
+            </div>
+            <div class="making-process">
+                <h2>𝙎𝙮𝙨𝙩𝙚𝙢 𝘾𝙤𝙣𝙨𝙩𝙧𝙪𝙘𝙩𝙞𝙤𝙣 𝙋𝙧𝙤𝙘𝙚𝙙𝙪𝙧𝙚</h2>
+               <p>The first phase focuses on setting up the LLM (Large Language Model) environment. Pre-trained models are fine-tuned with coding datasets to improve accuracy for multiple programming languages and frameworks. A FastAPI backend is created to handle prompt requests from the user, forward them to the model, and receive generated code outputs. This backend ensures scalability and smooth communication between the interface and the model.</p>
+               <p>In the second phase, a React/Next.js frontend is developed to allow users to enter simple natural-language prompts like “create a login page” or “generate an API endpoint.” Once the prompt is submitted, the system calls the backend, receives formatted code, and displays it neatly. Docker is used to containerize both frontend and backend components, ensuring that the system runs consistently across different machines and environments.</p>
+            </div>
+            <div class="how-it-works">
+                <h2>𝙊𝙥𝙚𝙧𝙖𝙩𝙞𝙤𝙣𝙖𝙡 𝙒𝙤𝙧𝙠𝙛𝙡𝙤𝙬</h2>
+                <p>The user types a development prompt into the interface, specifying the functionality or component they need. The frontend sends this request to the FastAPI backend, which passes it to the AI model trained with HuggingFace transformers. The model processes the instruction and generates complete, ready-to-use code.</p>
+                <p>Next, the backend returns the code to the frontend, where it is displayed in a structured and readable format. Developers can copy this code directly into their projects, test it, and deploy it. The workflow allows rapid generation of accurate code, significantly reducing development time while maintaining high-quality standards.</p>
+            <div class="result">
+                <h2>𝙁𝙞𝙣𝙖𝙡 𝙍𝙚𝙨𝙪𝙡𝙩</h2>
+               <p>GenDev becomes a fully functional generative AI development tool that automates code production, reduces developer workload, and accelerates project delivery while ensuring clean, reliable, and ready-to-use code.</p>
+            </div>
+            <a href="about.html" class="previous-btn">Previous</a>
+        </section>
+    </div>
+</body>
+</html>
